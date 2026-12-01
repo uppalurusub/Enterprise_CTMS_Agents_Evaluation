@@ -1,0 +1,70 @@
+Agent evaluation
+Agent evaluation measures whether an agent performs its intended tasks correctly and consistently.
+
+Evaluation is primarily about measuring quality against expected behavior.
+Agent observability
+Agent observability helps engineers understand what happened during execution and why.
+
+
+Six dimensions of enterprise agent evaluation
+1. Task correctness
+Did the agent accomplish the requested task?
+
+2. Workflow correctness
+Did it follow the correct execution path?
+
+3. Tool correctness
+Did it choose and use tools correctly?
+
+4. Safety and governance
+Did it respect permissions and policies?
+
+5. Performance
+Was execution sufficiently fast and reliable?
+
+6. Cost efficiency
+Was resource consumption acceptable?
+
+
+
+Task correctness metrics
+------------------------
+Metric				Description
+Task success rate	Percentage of tasks completed successfully
+Answer accuracy		Correctness against a reference answer
+Answer relevance	Relevance to the user query
+Completeness		Coverage of required information
+Format compliance	Conformance to expected output schema
+
+
+Workflow correctness metrics
+----------------------------
+Metric				Description
+Routing accuracy	Correct node or agent selected
+Workflow completion rate	Percentage of workflows reaching a valid terminal state
+Handoff accuracy	Correct delegation to another agent
+Retry rate			Percentage of executions requiring retries
+Loop rate			Frequency of repeated or unproductive execution
+State consistency	Whether required state is maintained correctly
+
+
+Tool evaluation metrics
+-----------------------
+Metric							Description
+Tool 							selection accuracy	Correct tool selected
+Argument validity				Arguments satisfy tool schema
+Tool execution success			Tool completed successfully
+Tool result relevance			Returned result supports the task
+Tool authorization compliance	Tool was called within permissions
+
+Performance metrics
+-------------------
+Metric							Description
+End-to-end latency				Total request execution time
+LLM latency						Time spent on model calls
+Tool latency					Time spent on external tools
+Retrieval latency				Time spent retrieving documents
+P50 latency						Median latency
+P95 latency						95th percentile latency
+P99 latency						99th percentile latency
+Error rate						Failed executions divided by total executions

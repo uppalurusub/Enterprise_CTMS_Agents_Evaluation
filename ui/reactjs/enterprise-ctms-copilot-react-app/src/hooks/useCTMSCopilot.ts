@@ -1,0 +1,4 @@
+import { useState } from "react"; import axios from "axios"; import { askCTMSCopilot } from "../api/ctmsApi"; import type { CTMSRequest, CTMSResponse } from "../types/ctms";
+export function useCTMSCopilot(){ const [data,setData]=useState<CTMSResponse|null>(null); const [loading,setLoading]=useState(false); const [error,setError]=useState("");
+ const ask=async(payload:CTMSRequest)=>{setLoading(true);setError("");try{const response=await askCTMSCopilot(payload);setData(response);}catch(e){setError(axios.isAxiosError(e)?String(e.response?.data?.detail??e.message):"Unexpected error");}finally{setLoading(false);}};
+ return {data,loading,error,ask}; }
